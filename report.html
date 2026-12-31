@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plagiarism Detection Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            color: #1f2937;
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+        .header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .badge {
+            background: #16a34a;
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .score-big {
+            font-size: 40px;
+            font-weight: bold;
+            color: #16a34a;
+            margin: 8px 0;
+        }
+        .metrics {
+            display: flex;
+            gap: 24px;
+            margin-top: 8px;
+            font-size: 16px;
+        }
+        .passage-card {
+            border-left: 4px solid #16a34a;
+            background: #f9fafb;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            border-radius: 4px;
+        }
+        .passage-title {
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        mark {
+            background: #fef08a;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        mark.doc-a {
+            background: #fde68a;
+        }
+        mark.doc-b {
+            background: #bfdbfe;
+        }
+        .chart-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+        .meta {
+            color: #6b7280;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="card">
+            <div class="header-row">
+                <div>
+                    <h1>t4_a.txt vs t4_b.txt</h1>
+                    <div class="meta">Generated on: 2026-12-31 18:36</div>
+                </div>
+                <span class="badge">Low</span>
+            </div>
+            <div class="score-big">27.4%</div>
+            <div class="metrics">
+                <div><strong>Cosine Similarity:</strong> 0.29</div>
+                <div><strong>Jaccard Similarity:</strong> 0.25</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Matched Passages (1)</h2>
+            
+            <div class="passage-card">
+                <div class="passage-title">Match #1</div>
+                <p><strong>Matched stems:</strong> <mark>artifici intellig transform modern educ mani remark way univers around world adopt intellig tutor system support student studi softwar platform analyz learn pattern provid person feedback everi individu learner teacher also benefit autom grade tool save valuabl hour academ semest routin administr task handl algorithm instructor dedic energi creativ discuss classroom</mark></p>
+                <p><strong>t4_a.txt:</strong> <mark class="doc-a">These software platforms analyze learning patterns and provide personalized feedback for every individual learner.</mark></p>
+                <p><strong>t4_b.txt:</strong> <mark class="doc-b">These software platforms analyze learning patterns and provide personalized feedback for every individual learner.</mark></p>
+            </div>
+            
+        </section>
+
+        
+        <section class="card">
+            <h2>Similarity Chart</h2>
+            <img src="similarity_chart.png" alt="Similarity Bar Chart" class="chart-img">
+        </section>
+        
+    </div>
+</body>
+</html>
